@@ -1,6 +1,9 @@
 # 3DCoCa
 
 > [!NOTE]
+> [**3D CoCa v3**](https://arxiv.org/abs/2611.33835) integrates **scene graphs** with **3D representation learning**, extending our framework to **urban scene understanding**! 🏙️
+
+> [!NOTE]
 > [**3D CoCa v2**](https://arxiv.org/abs/2601.06496) has been accepted to **IJCV 2026**! Contrastive learners with test-time search enable generalizable spatial intelligence. 🌍
 
 
